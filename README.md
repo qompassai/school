@@ -28,3 +28,7 @@ Protocol grounding: the estate task market and shared-attention
 design (auction rules R1-R11, MATE ladder) and the night-program
 school-scaling simulation results. Correctness lives in the checker
 net, never in a model's self-report.
+
+## License
+
+This repository is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the full text.
